@@ -1,0 +1,32 @@
+OrderID,Date,CustomerName,Product,Category,Quantity,Price,Total,City
+1001,12-01-1900,Rahul Sharma,Laptop,Electronics,1,55000,55000,Delhi
+1002,06-01-2025,Priya Verma,Smartphone,Electronics,2,20000,40000,Mumbai
+1003,07-01-2025,Amit Singh,Desk Chair,Furniture,1,7000,7000,Bangalore
+1004,08-01-2025,Neha Gupta,Headphones,Electronics,3,1500,4500,Delhi
+1005,09-01-2025,Rohit Mehta,Table,Furniture,1,12000,12000,Pune
+1006,10-01-2025,Sneha Jain,Notebook,Stationery,5,100,500,Jaipur
+1007,11-01-2025,Arjun Patel,Pen Set,Stationery,4,200,800,Ahmedabad
+1008,12-01-2025,Kavita Roy,Monitor,Electronics,1,15000,15000,Kolkata
+1009,13-01-2025,Vikas Yadav,Keyboard,Electronics,2,1200,2400,Delhi
+1010,14-01-2025,Anjali Nair,Mouse,Electronics,3,800,2400,Kochi
+1011,15-01-2025,Deepak Kumar,Sofa,Furniture,1,25000,25000,Delhi
+1012,16-01-2025,Pooja Shah,Printer,Electronics,1,9000,9000,Mumbai
+1013,17-01-2025,Nitin Agarwal,Bookshelf,Furniture,1,8000,8000,Jaipur
+1014,18-01-2025,Simran Kaur,Tablet,Electronics,2,18000,36000,Chandigarh
+1015,19-01-2025,Rajesh Khanna,Whiteboard,Stationery,1,2000,2000,Delhi
+1016,20-01-2025,Meena Iyer,Laptop Bag,Accessories,2,1500,3000,Chennai
+1017,21-01-2025,Varun Malhotra,Power Bank,Accessories,3,1200,3600,Delhi
+1018,22-01-2025,Sonal Das,Desk Lamp,Furniture,2,1000,2000,Kolkata
+1019,23-01-2025,Manish Tiwari,Router,Electronics,1,3000,3000,Delhi
+1020,24-01-2025,Rekha Kapoor,Office Chair,Furniture,1,8500,8500,Mumbai
+1021,25-01-2025,Suresh Pillai,Calculator,Stationery,2,500,1000,Kochi
+1022,26-01-2025,Ritu Saxena,Mobile Cover,Accessories,4,300,1200,Delhi
+1023,27-01-2025,Karan Joshi,External HDD,Electronics,1,5000,5000,Pune
+1024,28-01-2025,Divya Reddy,USB Cable,Accessories,5,200,1000,Hyderabad
+1025,29-01-2025,Ankit Mishra,Study Table,Furniture,1,10000,10000,Delhi
+1026,30-01-2025,Alok Pandey,Gaming Mouse,Electronics,2,1800,3600,Lucknow
+1027,31-01-2025,Shreya Bose,Office Desk,Furniture,1,14000,14000,Kolkata
+1028,01-02-2025,Imran Khan,Wireless Earbuds,Electronics,2,3500,7000,Bhopal
+1029,02-02-2025,Pallavi Joshi,File Folder,Stationery,10,50,500,Indore
+1030,03-02-2025,Rakesh Yadav,LED Monitor,Electronics,1,17000,17000,Delhi
+1031,04-02-2025,Nisha Kapoor,Desk Organizer,Accessories,3,700,2100,Chandigarh
