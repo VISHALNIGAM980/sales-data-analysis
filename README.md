@@ -8,7 +8,20 @@ Analysis of retail sales data covering trends, top products, regional performanc
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, SciPy  
 
 ## DATASET  
-[Apna dataset describe karo — jaise rows, columns, time period]  
+The dataset used in this project is a synthetic retail sales dataset created for analysis purposes.  
+It contains sales transaction records with the following features:
+
+- Date: The date on which the sale occurred  
+- Product: Name of the product sold  
+- Category: Category to which the product belongs  
+- Region: Location/region of the sale  
+- Quantity: Number of units sold  
+- Price: Price per unit  
+- Sales: Total sales value (Quantity × Price)  
+
+Additional features like Month and Month_Num were derived from the Date column for time-based analysis.
+
+The dataset is used to perform data cleaning, exploratory data analysis (EDA), visualization, and machine learning-based sales prediction.
 
 ## KEY FINDINGS  
 
